@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tigrin Pro Max</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="auth" class="center">
+    <div class="card">
+        <h2>🐯 TIGRIN PRO MAX</h2>
+        <input type="text" id="user" placeholder="Usuário">
+        <input type="password" id="pass" placeholder="Senha">
+        <button onclick="login()">Entrar</button>
+        <button onclick="register()">Cadastrar</button>
+        <p id="authMsg"></p>
+    </div>
+</div>
+
+<div id="game" class="hidden">
+    <header>
+        <h1>🐯 TIGRIN</h1>
+        <div>
+            Saldo: R$ <span id="saldo">100</span>
+            <button onclick="logout()">Sair</button>
+        </div>
+    </header>
+
+    <div class="slot-container">
+        <div class="slot" id="slot1">🍒</div>
+        <div class="slot" id="slot2">🍋</div>
+        <div class="slot" id="slot3">🐯</div>
+    </div>
+
+    <button class="spin-btn" onclick="spin()">GIRAR</button>
+
+    <h3 id="result"></h3>
+
+    <div class="history">
+        <h4>Histórico</h4>
+        <ul id="historyList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
